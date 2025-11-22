@@ -12,6 +12,7 @@ builder.Services.AddDbContext<ExoContext>(options =>
 
 // Registrar o Repository
 builder.Services.AddScoped<ProjetoRepository>();
+builder.Services.AddTransient<UsuarioRepository, UsuarioRepository>();
 
 var app = builder.Build();
 
